@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "NotaFácil", "slug": "notafacil", "scheme": "notafacil", "version": "1.0.0", "orientation":"portrait", "userInterfaceStyle":"light",
+    "ios":{"supportsTablet":true}, "android":{"edgeToEdgeEnabled":true},
+    "plugins":["expo-router", ["expo-image-picker",{"photosPermission":"Permita selecionar imagens de notas fiscais.","cameraPermission":"Permita fotografar notas fiscais."}], "expo-document-picker"],
+    "experiments":{"typedRoutes":true}
+  }
+}
