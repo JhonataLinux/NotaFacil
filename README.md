@@ -20,6 +20,9 @@ O projeto foi desenvolvido para fins acadêmicos, aplicando conceitos de desenvo
 - Armazenamento local utilizando SQLite.
 - Validação dos campos de cadastro.
 
+- <img width="1536" height="1024" alt="Mockup do App NotaFácil em Quatro Telas" src="https://github.com/user-attachments/assets/8e9b6fe7-05f8-47ab-952d-5724ba3c8fa1" />
+
+
 ## 🛠️ Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
